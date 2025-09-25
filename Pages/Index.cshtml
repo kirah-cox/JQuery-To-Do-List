@@ -1,0 +1,36 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div>
+  <div id="banner-message">To do list:</div>
+  <div>
+    <ul id="todolist";>
+      <li class="not-completed">
+        Task 1
+        <input type="checkbox">
+      </li>
+      <li class="not-completed">
+        Task 2
+        <input type="checkbox"/>
+        </li>
+      <li class="not-completed">
+        Task 3
+        <input type="checkbox"/>
+        </li>
+      <li class="not-completed">
+        Task 4
+        <input type="checkbox"/>
+        </li>
+    </ul>
+  </div>
+  <div>
+    <form id="addtaskform">
+      <label for="addtaskname">Task:</label><br>
+      <input type="text" id="addtask" name="addtaskname"><br>
+    </form>
+    <button type="button"; id="myButton">Add Task</button>
+  </div>
+</div>
